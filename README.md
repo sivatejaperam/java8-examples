@@ -1,1 +1,5 @@
-# java8-examples
+# Java 8 Features
+- Lambdas
+- Streams
+- Date and time
+- 
